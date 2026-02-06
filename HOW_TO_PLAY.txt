@@ -1,0 +1,17 @@
+FÜNF NIGHTS AT SCHUCHTERS
+========================
+
+Double-click FuenfNightsAtSchuchters.exe to play.
+No Python or installation needed.
+
+CONTROLS
+--------
+- DOOR      Close/open the door. When closed, Schuchter goes back to the start.
+- LIGHT     Flash the hallway (only when door is open) to see if Schuchter is there.
+- CAMERAS   Open the tablet to see all rooms. Click "Principal's Office" (bottom-right),
+            then HOLD "HOLD TO WIND MUSIC BOX" to keep the Principal from getting out.
+
+GOAL
+----
+Survive until 6 AM. Keep the music box wound and close the door when Schuchter reaches it.
+Have fun!

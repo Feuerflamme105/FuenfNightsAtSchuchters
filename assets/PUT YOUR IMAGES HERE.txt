@@ -1,0 +1,15 @@
+This is the ASSETS folder.
+Put your background and Schuchter images here.
+
+Full path to this folder:
+C:\Users\Elia\FuenfNightsAtSchuchters\assets
+
+Image names the game looks for:
+  menu_bg.png
+  office_bg.png
+  camera_bg.png
+  schuchter.png
+  schuchter_jumpscare.png
+  room_0.png ... room_5.png
+
+See ASSETS_README.txt in this folder for details.

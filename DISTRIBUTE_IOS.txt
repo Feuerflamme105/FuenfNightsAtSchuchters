@@ -1,0 +1,39 @@
+========================================
+  Play on iPhone / iPad (iOS) – Web version
+========================================
+
+Pygame does not run as a native iOS app. To play on iPhone/iPad you have two options:
+
+----------------------------------------
+OPTION A: Play in Safari (recommended)
+----------------------------------------
+
+1. Build the game for the web using Pygbag (run on a PC/Mac with Python):
+
+   pip install pygbag
+   pygbag .
+
+   This starts a local server. To get a version you can put online:
+
+   - Use "Build" in the Pygbag menu, or
+   - Host the game on itch.io (itch.io supports HTML5 games) or GitHub Pages.
+
+2. On your iPhone/iPad:
+   - Open Safari and go to the game URL (e.g. your itch.io page or the link from the person who built it).
+   - Tap to play. Touch = click (tap buttons, tap door, tap cameras).
+   - Optional: In Safari, tap Share → "Add to Home Screen" to get an icon and play like an app.
+
+No App Store needed. Works in Safari on iOS.
+
+----------------------------------------
+OPTION B: Native iOS app (advanced)
+----------------------------------------
+
+To get a real .ipa for the App Store you would need to port the game to a framework that supports iOS, for example:
+
+- Kivy (Python) – kivy.org
+- Or reimplement the game in Swift/SpriteKit or Unity
+
+The current code is already compatible with Option A (Pygbag + Safari on iOS).
+
+========================================
