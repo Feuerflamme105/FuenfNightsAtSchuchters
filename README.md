@@ -2,6 +2,8 @@
 
 A parody of Five Nights at Freddy's 1 – school edition. Survive the night shift until 6 AM. Don't let Schuchter catch you!
 
+[▶ **Play in Browser**](https://feuerflamme105.github.io/FuenfNightsAtSchuchters/)
+
 ## How to run
 
 1. Install Python 3.8+ and create a virtual environment (optional):
